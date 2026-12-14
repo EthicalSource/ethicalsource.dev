@@ -7,7 +7,7 @@ bylineDate = "December 14, 2026"
 +++
 
 Last week, the Organization for Ethical Source launched the
-[ETHOS (Ethical Tooling Harness for Open Source) Working Group]([https://ethos-protocol.ai/).
+[ETHOS (Ethical Tooling Harness for Open Source) Working Group](https://ethos-protocol.ai/).
 The goals of ETHOS grew out of a year of work within the
 [CHAOSS AI Alignment for OSS Working Group](https://github.com/chaoss/wg-ai-alignment/blob/main/README.md), centred on a fundamental
 question: *AI aligned with whom?* And, more importantly, a conviction
