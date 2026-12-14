@@ -1,6 +1,6 @@
 +++
 title = "Introducing ETHOS: A Protocol for Harnessing Open Source's Economic Power"
-summary = "Last week, the Organization for Ethical Source launched the ETHOS (Ethical Tooling Harness for Open Source) Working Group.."
+summary = "Last week, the Organization for Ethical Source launched the ETHOS (Ethical Tooling Harness for Open Source) Working Group."
 slug = "ethos-announcement"
 type = "blog"
 bylineDate = "December 14, 2026"
