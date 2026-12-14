@@ -1,9 +1,9 @@
 +++
 title = "Introducing ETHOS: A Protocol for Harnessing Open Source's Economic Power"
-summary = "Last week, the Organization for Ethical Source launched the ETHOS (Ethical Tooling Harness for Open Source) Working Group."
+summary = "Open Source communities need a shared way to set ethical AI boundaries. ETHOS is a new open protocol for enforceable, machine-readable AI values."
 slug = "ethos-announcement"
 type = "blog"
-bylineDate = "December 14, 2026"
+bylineDate = "December 15, 2026"
 +++
 
 Last week, the Organization for Ethical Source launched the
@@ -51,10 +51,10 @@ We welcome all forms of participation, from ethical inquiry, research
 and standards development to technical experimentation and innovation
 in the tooling that will bring the protocol to life.
 
-Visit [ethos-protocol.ai](https://ethos-protocol.ai/)to learn more about the project,
+Visit [ethos-protocol.ai](https://ethos-protocol.ai/) to learn more about the project,
 its working group and opportunities to participate. We invite you to
 [join the Organization for Ethical Source community](https://ethicalsource.dev/) and connect
-with us in the ETHOS working group channel.
+with us in the ETHOS working group channel on Slack.
 
-You can also [reach out to working group leads](https://ethos-protocol.ai/contact/)Coraline Ada
+You can also [reach out to working group leads](https://ethos-protocol.ai/contact/) Coraline Ada
 Ehmke, Justin Wheeler or Emma Irwin with questions about the initiative.
