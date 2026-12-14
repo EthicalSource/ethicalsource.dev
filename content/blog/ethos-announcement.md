@@ -9,9 +9,9 @@ bylineDate = "December 14, 2026"
 Last week, the Organization for Ethical Source launched the
 [ETHOS (Ethical Tooling Harness for Open Source) Working Group](https://ethos-protocol.ai/).
 The goals of ETHOS grew out of a year of work within the
-[CHAOSS AI Alignment for OSS Working Group](https://github.com/chaoss/wg-ai-alignment/blob/main/README.md), centred on a fundamental
+[CHAOSS AI Alignment for OSS Working Group](https://github.com/chaoss/wg-ai-alignment/blob/main/README.md), centered on a fundamental
 question: *AI aligned with whom?* And, more importantly, a conviction
-that **the open communities whose collective knowledge and labour
+that **the open communities whose collective knowledge and labor
 underpin the AI economy must have the power to shape the values,
 priorities and practices that govern AI development and use.**
 
@@ -28,7 +28,7 @@ What might become possible if we approached these challenges together?**
 
 Bringing together a global community of FOSS practitioners, governance
 experts, technologists, designers, scholars, legal professionals and
-activists, ETHOS is not a definition, a licence, or a piece of software.
+activists, ETHOS is not a definition, a license, or a piece of software.
 **ETHOS is a protocol for collective action**, being developed as an
 open, platform-agnostic standard through community-driven co-design.
 Rooted in social, economic and ecological sustainability, ETHOS draws
