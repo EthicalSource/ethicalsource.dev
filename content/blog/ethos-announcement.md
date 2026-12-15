@@ -1,6 +1,6 @@
 +++
-title = "Introducing ETHOS: A Protocol for Harnessing Open Source's Economic Power"
-summary = "Open Source communities need a shared way to set ethical AI boundaries. ETHOS is a new open protocol for enforceable, machine-readable AI values."
+title = "Power Back to Communities: Introducing the ETHOS Protocol"
+summary = "Open Source communities need a shared way to set ethical AI boundaries. ETHOS is a new open protocol for enforceable, machine-readable rules about AI."
 slug = "ethos-announcement"
 type = "blog"
 bylineDate = "December 15, 2026"
